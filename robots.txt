@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://edlang19891.github.io/work-shift-calendar/sitemap.xml
